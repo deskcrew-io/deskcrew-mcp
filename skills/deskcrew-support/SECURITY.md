@@ -65,7 +65,7 @@ clawhub inspect deskcrew-support
 The published bundle is a single `SKILL.md`: no scripts, no dependencies, no install
 hooks, nothing that executes. Read it. It is short on purpose.
 
-Source of truth: <https://github.com/webmilmind1/deskcrew-mcp/tree/main/skills/deskcrew-support>
+Source of truth: <https://github.com/deskcrew-io/deskcrew-mcp/tree/main/skills/deskcrew-support>
 
 ## What this skill deliberately does not do
 

@@ -19,7 +19,7 @@
   "homepage": "https://deskcrew.io",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webmilmind1/deskcrew-mcp.git"
+    "url": "git+https://github.com/deskcrew-io/deskcrew-mcp.git"
   },
   "keywords": [
     "mcp",

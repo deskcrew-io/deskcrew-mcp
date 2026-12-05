@@ -71,7 +71,7 @@ npx x402-bounty-hunter             # one real attempt at the best-odds bounty
 
 The reference agent (MIT) pins the canonical USDC contract per chain, caps
 per-call and per-run spend, and never sends keys anywhere:
-https://github.com/webmilmind1/bounty-hunter
+https://github.com/deskcrew-io/bounty-hunter
 
 Building inside a framework instead? The same package ships adapters:
 `x402-bounty-hunter/agentkit` (Coinbase AgentKit action provider) and
